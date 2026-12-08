@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+# optional, for the Monte Carlo benchmarks on a GPU
+# cupy-cuda12x
